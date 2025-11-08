@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+transformers
+torch
+Pillow
+opencv-python
+regex
+pytesseract
